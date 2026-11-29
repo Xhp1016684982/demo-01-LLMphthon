@@ -44,3 +44,4 @@ for x in adj:
   for y in fruits:
     print(x, y)
     # 提交到mastar
+    # 提交失败
