@@ -43,4 +43,4 @@ fruits = ["apple", "banana", "cherry"]
 for x in adj:
   for y in fruits:
     print(x, y)
-    # 提交到masta
+    # 提交到mastar
