@@ -43,7 +43,3 @@ fruits = ["apple", "banana", "cherry"]
 for x in adj:
   for y in fruits:
     print(x, y)
-    # 提交到mastar
-    # 提交失败
-    # 第三次推送失败
-    # 第四次推送
