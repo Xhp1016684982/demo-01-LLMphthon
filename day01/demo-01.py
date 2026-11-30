@@ -1,45 +1,22 @@
-a = 66
-b = 200
+from operator import truediv
 
-if b > a:
-  pass
-else:
-    pass
-def my_function(*kids):
-  print("The youngest child is " + kids[2])
+print(isinstance(True, int))#bool 是继承int类型
 
-my_function("Phoebe", "Jennifer", "Rory")
+print("输入","*"*100)
+# input_str=input("请输入：")#请输入：213
+# print("input_str类型为",type(input_str))#input_str类型为 <class 'str'>
 
-def tri_recursion(k):
-  if(k>0):
-    result = k+tri_recursion(k-1)
-    print(result)
-  else:
-    result = 0
-  return result
+# age=input("请输入年龄：")#请输入年龄：34
+# print(f"你输入的年龄是{age},{type(age)}")#你输入的年龄是34,<class 'str'>
 
-print("\n\nRecursion Example Results")
-tri_recursion(6)
+print("输出","*"*100)
+a=100
+b=2.5
+c=True
+print("a={0},b={1},c={2}".format(a,b,c))
+print("a={r1},b={r2},c={r3}".format(r1=a,r2=b,r3=c))
 
-x = 52
-
-if x > 10:
-  print("Above ten,")
-  if x > 20:
-    print("and also above 20!")
-  else:
-    print("but not above 20.")
-
-i = 1
-while i < 6:
-  print(i)
-  i += 1
-else:
-  print("i is no longer less than 6")
-
-adj = ["red", "big", "tasty"]
-fruits = ["apple", "banana", "cherry"]
-
-for x in adj:
-  for y in fruits:
-    print(x, y)
+print("*************数字格式化***************************************************************************************")
+float_1=465434.567898765
+print("{:*^20,.2f}".format(float_1))
+print(f"{a=},{b=},{c=},{float_1=}")
