@@ -24,7 +24,7 @@ class Sedan(Car):
     def calr(self):
         if 0 <= self.numb <= 7:
             self.rent = self.numb * self.dayRent
-        elif numb <= 150:
+        elif self.numb <= 150:
             self.rent = self.numb * self.dayRent * 0.9
         else:
             self.rent = self.numb * self.dayRent * 0.7
@@ -48,10 +48,10 @@ class Coach(Car):
         if 0 <= self.numb <= 3:
             self.rent = self.numb * self.dayRent
 
-        elif numb <= 7:
+        elif self.numb <= 7:
             self.rent = self.numb * self.dayRent * 0.9
 
-        elif numb <= 150:
+        elif self.numb <= 150:
             self.rent = self.numb * self.dayRent * 0.8
 
         else:
